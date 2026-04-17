@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsiveness.css">
+    <title>Profile Card</title>
+</head>
+
+<body>
+
+    <article class="profilecard" data-testid="test-profile-card">
+
+  <!-- IMAGE + NAME -->
+  <section class="image">
+    <figure>
+      <img 
+        src="/image/3U3A0370.JPG" 
+        alt="Portrait of Okeke Nancy"
+        data-testid="test-user-avatar"
+      >
+      <figcaption>Frontend Developer</figcaption>
+    </figure>
+
+    <div class="name">
+      <h2 data-testid="test-user-name">Okeke Nancy</h2>
+
+      <div class="time-box index">
+        <p data-testid="test-user-time" id="stamp" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BIO -->
+  <section>
+    <p data-testid="test-user-bio" class="para">
+      Hi, I am Nancy. A passionate frontend developer focused on building smart,
+      responsive, user-friendly web apps and continuously improving my skills.
+    </p>
+  </section>
+
+  <!-- SOCIAL LINKS -->
+  <nav class="links" data-testid="test-user-social-links">
+    <h4>Connect with me</h4>
+
+    <a 
+      href="https://github.com/NEON-NANA"
+      target="_blank"
+      rel="noopener noreferrer"
+      data-testid="test-user-social-github"
+    >
+      GitHub
+    </a>
+
+    <a 
+      href="https://x.com/neon___nana?s=21"
+      target="_blank"
+      rel="noopener noreferrer"
+      data-testid="test-user-social-twitter"
+    >
+      Twitter
+    </a>
+  </nav>
+
+  <!-- HOBBIES & DISLIKES -->
+  <main class="move">
+
+    <section class="move1">
+      <h3>❤ Hobbies</h3>
+      <ul data-testid="test-user-hobbies">
+        <li>Reading</li>
+        <li>Painting</li>
+        <li>Coding</li>
+        <li>Debugging</li>
+      </ul>
+    </section>
+
+    <section class="move2">
+      <h3>👎 Dislikes</h3>
+      <ul data-testid="test-user-dislikes">
+        <li>Loud noises</li>
+        <li>Dirty environment</li>
+        <li>Loud chewing</li>
+        <li>Cluttered workspace</li>
+      </ul>
+    </section>
+
+  </main>
+
+</article>
+    <script>
+
+        const milliseconds =  Date.now();
+        document.getElementById("stamp").textContent = milliseconds;
+    </script>
+</body>
+
+</html>

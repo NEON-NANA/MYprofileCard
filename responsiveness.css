@@ -1,0 +1,165 @@
+
+
+
+
+
+/* Large devices (desktops, 1025px and up) */
+@media (min-width: 1025px) {
+    .image {
+        width: 1200px;
+    }
+
+    .para {
+        width: 1400px;
+    }
+
+    .move1,
+    .move2 {
+        width: 400px;
+    }
+
+    .me {
+        display: flex;
+        margin: auto;
+        height: 100px;
+        width: 1200px;
+        text-align: center;
+        justify-content: center;
+        gap: 50px;
+        padding-top: 10px;
+        font-size: 20px;
+    }
+
+}
+
+/* Medium devices (tablets, 601–1024px) */
+@media (max-width: 1024px) {
+    .image {
+        width: 90%;
+    }
+
+    .para {
+        width: 95%;
+        flex-wrap: wrap;
+        overflow: hidden;
+        font-size: 18px;
+        padding-left: 3px;
+        min-height: 150px;
+    }
+
+    .move1,
+    .move2 {
+        width: 45%;
+    }
+
+    .me {
+        display: flex;
+        margin: auto;
+        height: 100px;
+        width: 1200px;
+        text-align: center;
+        justify-content: center;
+        gap: 40px;
+        padding-top: 10px;
+        font-size: 20px;
+    }
+
+    .extra {
+        font-size: 18px;
+        height: auto;
+    }
+
+}
+
+
+
+
+/* Small devices (phones, 0–600px) */
+@media (max-width: 600px) {
+  /* body {
+    width: 100%;
+    max-width: 100%;
+    height: auto;          /* let content define height */
+    /* margin: 0;             /* avoid unwanted gaps */
+   /* padding: 10px;         breathing space */
+  /*} */
+
+  .me {
+    flex-direction: column; /* stack items vertically */
+    width: 100%;
+    height: auto;
+    gap: 20px;              /* smaller gap for mobile */
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  .image {
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    margin: 20px auto;
+    text-align: center;
+  }
+
+  section img {
+    width: 150px;           /* smaller image size */
+    height: 150px;
+    border-radius: 50%;     /* keep circular */
+  }
+
+  .para {
+    width: 100%;
+    height: auto;
+    font-size: 16px;
+    line-height: 24px;
+    margin: 20px auto;
+    padding: 10px;
+    border-radius: 20px;
+  }
+
+  .links {
+    width: 100%;
+    height: auto;
+    font-size: 14px;
+    padding: 10px;
+    margin-top: 15px;
+  }
+
+  .move {
+    flex-direction: column; /* stack cards vertically */
+    gap: 15px;
+    margin-top: 20px;
+  }
+
+  .move1, .move2 {
+    width: 100%;
+    height: auto;
+    font-size: 16px;
+    line-height: 22px;
+    padding: 10px;
+  }
+   
+  /* .name{
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    
+  
+  } */
+
+  .name {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* centers horizontally */
+    text-align: center;    /* centers text */
+    padding-left: 0;       /* remove desktop offset */
+  }
+
+  .index {
+    margin-top: 10px;
+  }
+  .name h2{
+    font-size:16px;
+    font-weight: 100;
+  }
+}
